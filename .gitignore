@@ -1,0 +1,11 @@
+/out/
+.build*/
+.build
+*.o
+*.obj
+*.a
+*.log
+.vscode/
+.idea/
+.venv/
+.DS_Store
